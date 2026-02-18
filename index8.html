@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scientific Calculator</title>
+    <link rel="stylesheet" href="style8.css">
+</head>
+<body>
+    <div class="container">
+        <aside class="tips-sidebar">
+            <button class="toggle-tips">Tips & Help</button>
+            <div class="tips-content">
+                <h3>How to Use</h3>
+                <ul>
+                    <li><strong>Basic Ops:</strong> Click numbers and operators (+, -, *, /). Press = to calculate.</li>
+                    <li><strong>Scientific:</strong> Use sin, cos, tan (in degrees/radians). Toggle mode with DEG/RAD.</li>
+                    <li><strong>Examples:</strong> sin(30) = 0.5 (in degrees). log(100) = 2. Press π for 3.14159.</li>
+                    <li><strong>Shortcuts:</strong> Enter for =, Backspace to delete, C to clear.</li>
+                    <li><strong>Tips:</strong> Use parentheses for order. Memory: M+ to add, MR to recall.</li>
+                </ul>
+            </div>
+        </aside>
+        <main class="calculator">
+            <div class="display">
+                <input type="text" id="display" readonly>
+            </div>
+            <div class="buttons">
+                <button class="btn clear">C</button>
+                <button class="btn backspace">⌫</button>
+                <button class="btn memory" id="mr">MR</button>
+                <button class="btn memory" id="mc">MC</button>
+                <button class="btn">7</button>
+                <button class="btn">8</button>
+                <button class="btn">9</button>
+                <button class="btn operator">/</button>
+                <button class="btn">4</button>
+                <button class="btn">5</button>
+                <button class="btn">6</button>
+                <button class="btn operator">*</button>
+                <button class="btn">1</button>
+                <button class="btn">2</button>
+                <button class="btn">3</button>
+                <button class="btn operator">-</button>
+                <button class="btn">0</button>
+                <button class="btn">.</button>
+                <button class="btn equals">=</button>
+                <button class="btn operator">+</button>
+                <button class="btn sci" id="sin">sin</button>
+                <button class="btn sci" id="cos">cos</button>
+                <button class="btn sci" id="tan">tan</button>
+                <button class="btn sci" id="log">log</button>
+                <button class="btn sci" id="ln">ln</button>
+                <button class="btn sci" id="sqrt">√</button>
+                <button class="btn sci" id="pow">^</button>
+                <button class="btn sci" id="fact">!</button>
+                <button class="btn sci" id="pi">π</button>
+                <button class="btn sci" id="e">e</button>
+                <button class="btn sci" id="deg-rad">DEG</button>
+                <button class="btn sci" id="m-plus">M+</button>
+                <button class="btn sci" id="m-minus">M-</button>
+                <button class="btn sci" id="open-paren">(</button>
+                <button class="btn sci" id="close-paren">)</button>
+            </div>
+            <button class="theme-toggle">Toggle Dark Mode</button>
+        </main>
+    </div>
+    <script src="script8.js"></script>
+</body>
+</html>
